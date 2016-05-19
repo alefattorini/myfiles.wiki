@@ -72,6 +72,11 @@ Collectd with CGP
 * Webtop 4
 * Roundecubemail
 
+Following supported modules have been moved inside the NethForge:
+
+* SOGo
+* WebVirtMgr (KVM)
+
 ### Temporary unsupported modules:
 
 * Shared folder, including Samba and HTTP shares (a full refactor is needed)
@@ -81,12 +86,7 @@ Collectd with CGP
 * Pop3 proxy
 * Adagios and OCS inventory
 
-Following supported modules have been moved inside the NethForge:
-
-* SOGo
-* WebVirtMgr (KVM)
-
-Deprecated modules:
+### Deprecated modules:
 
 * Web fax client (Faxweb2)
 * Collectd web, replaced by CGP
