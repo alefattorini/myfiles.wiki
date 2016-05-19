@@ -68,28 +68,28 @@ Collectd with CGP
 * MariaDB (MySQL)
 * PostgreSQL
 * SNMP
-* 
+* Chat
+* Webtop 4
+* Roundecubemail
 
 ### Temporary unsupported modules:
 
 * Shared folder, including Samba and HTTP shares (a full refactor is needed)
-* Webtop 4
-* Roundecubemail (should work without phonebook)
-* Chat
 * Web proxy and web content filter
 * VPN IPSec (tunnels alreay work)
 * Owncloud (need testing with AD and OpenLDAP)
 * Pop3 proxy
 * Adagios and OCS inventory
 
-Following supported modules have been moved inside the NethForge
-SOGo
-WebVirtMgr (KVM)
+Following supported modules have been moved inside the NethForge:
+
+* SOGo
+* WebVirtMgr (KVM)
 
 Deprecated modules:
 
-Fax web client (Faxweb2)
-Collectd web, replaced by CGP
+* Web fax client (Faxweb2)
+* Collectd web, replaced by CGP
 
 
 
