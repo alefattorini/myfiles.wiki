@@ -72,7 +72,7 @@ Collectd with CGP
 * Webtop 4
 * Roundecubemail
 
-Following supported modules have been moved inside the NethForge:
+Following modules have been moved inside the NethForge:
 
 * SOGo
 * WebVirtMgr (KVM)
