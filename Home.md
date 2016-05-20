@@ -97,12 +97,18 @@ Following modules have been moved inside the NethForge:
 
 ## Download and Test
 
-We need your help to **make NethServer 7 the best release yet**, so please take some time to download and try out the Alpha and make sure the things that are important to you are working. Upgrade from Alpha 2 is NOT supported!
+We need your help to **make NethServer 7 the best release yet**, so please take some time to download and try out the Alpha and make sure the things that are important to you are working.
+You can install it on a virtual machine or on a bare-metal server using a DVD or USB stick.
+
+Please, note that upgrade from Alpha 2 is NOT supported.
 
 If you find a bug, please report it – every bug you uncover is a chance to improve the experience for thousands of NethServer users worldwide.
 
 Together, **we can make NethServer rock-solid**. We have a culture of coordinating new features and pushing fixes upstream as much as possible, and your feedback will help improve not only NethServer but Linux and free software as a whole.
 
-Ready to check it out? Then head to the docs and download
+Ready to check it out? Then head to the docs and download:
 
+* Administrator manual: http://docs.nethserver.org/en/v7a/
+* Developer manual: http://docs.nethserver.org/projects/nethserver-devel/en/v7a/
+* ISO:
 
