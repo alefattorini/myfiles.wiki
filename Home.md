@@ -28,9 +28,9 @@ NethServer is now able to act as Samba Active Directory Controller.  Samba Domai
 * Group policies can be deployed through native MS-Windows tools
 * Windows workstations can seamlessly join the AD Domain, no more registry tweaks are needed.
 
-## Differences from NethServer 6.x
+## Differences from NethServer 6
 
-On NethServer 6, we joined to an Active Directory domain in Samba ADS mode, Therefore some limitations came up:
+On NethServer 6, we joined an Active Directory domain in Samba ADS mode, Therefore some limitations came up:
 
 * only some services were configured to work with it,
 * the web UI did not show AD accounts at all. 
