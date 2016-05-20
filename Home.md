@@ -33,8 +33,14 @@ NethServer is now able to act as Samba Active Directory Controller.  Samba Domai
 On NethServer 6, we joined an Active Directory domain in Samba ADS mode, Therefore some limitations came up:
 
 * only some services were configured to work with it,
-* the web UI did not show AD accounts at all. 
-* the implementation and the configuration was very complex: 4K lines of code and 3 user databases to keep aligned
+* the web UI did not show AD accounts at all,
+* the implementation and the configuration was very complex: 4K lines of code and 3 user databases to keep aligned.
+
+The old Windows NT domain controller role, known as Primary Domain Controller (PDC) role is no more available.  
+
+The workstation (WS) role supports only guest access to file shares.
+
+Upgrade of NethServer 6 is not implemented in Alpha 3.  It is planned for the future releases.  Both PDC and WS roles should be migrated to Active Directory, to keep the same user authenticated access on file shares.
 
 ## Big mail server enhancements
 
