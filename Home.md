@@ -1,6 +1,6 @@
-After a few months of hard work, I'm proud to announce that **NethServer 7 alpha3 has been released** and is publicly available.
+After a few months of hard work, I'm proud to announce that **NethServer 7 alpha 3 has been released** and is publicly available.
 
-Alpha3 is another big step forward towards the **Active Directory integration and a centralized account management** (so-called "multi-site").
+*NethServer Alpha 3* brings the **Active Directory integration and a centralized account management** (so-called "multi-site").
 
 We’re thrilled to share it with you and hear your feedback. We’ve got a lot of news to share with you, so let’s jump right into it.
 
