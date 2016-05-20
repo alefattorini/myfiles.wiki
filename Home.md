@@ -1,38 +1,43 @@
 After a few months of hard work, I'm proud to announce that **NethServer 7 alpha3 has been released** and is publicly available.
 
-Alpha3 is another big step forward towards the **Active Directory integration and a centralized account management** (so-called "multi-site") 
+Alpha3 is another big step forward towards the **Active Directory integration and a centralized account management** (so-called "multi-site").
 
 We’re thrilled to share it with you and hear your feedback. We’ve got a lot of news to share with you, so let’s jump right into it.
 
 ## Overview
 
-NethServer is now designed to **leverage existing Microsoft AD infrastructure and simplify administrative and user control**. Administrators can quickly and securely roll out policy decisions using their existing Active Directory. Users authenticate against a single directory, removing the need for multiple accounts, syncing passwords or duplicating information.
+NethServer is now designed to **leverage existing Active Directory infrastructure and simplify administrative and user control**. Administrators can quickly and securely roll out policy decisions using their existing Active Directory. Users authenticate against a single directory, removing the need for multiple accounts, syncing passwords or duplicating information.
 
 
 ## Account management
-Account management is now part of the core, so after the installation different scenarios are supported:
+Account management module is included in the ISO, so after the installation the following scenarios are supported out of the box:
 
-* on the local machine running OpenLDAP or Samba Active Directory
-* on a remote NethServer running OpenLDAP or on a remote Active Directory (Samba or Windows)
+* connecting a remote NethServer running OpenLDAP,
+* connecting a remote Active Directory Domain Controller (Samba or Windows).
 
-## Samba4 technology
-Integrating Samba4 technologies, **NethServer is able to become an Active Directory Controller** itself, joining a Windows Server, LDAP server or any Samba4-based controller, like another NethServer as well.
+By installing additional modules from the Software Center, it is possible to run one of the following identity backends:
+* OpenLDAP,
+* Samba Active Directory.
 
-Benefits from Samba4 technology
+## Samba 4 technology
 
-* different NethServer installations can now share users and groups
-* it's available an advanced domain management through the RSAT tools
+NethServer is now able to act as Samba Active Directory Controller.  Samba Domain Controllers are compatible with the Microsoft Active Directory implementation, that means
+
+* NethServer can replace a Microsoft Active Directory Domain Controller
+* Native MS-Windows management tools, like RSAT tools and AD PowerShell are compatible with NethServer
+* Group policies can be deployed through native MS-Windows tools
+* Windows workstations can seamlessly join the AD Domain, no more registry tweaks are needed.
 
 ## Differences from NethServer 6.x
 
-On NethServer 6, we joined to an Active Directory domain in Samba ADS mode, Therefore some limitations come up:
+On NethServer 6, we joined to an Active Directory domain in Samba ADS mode, Therefore some limitations came up:
 
-* only some services are configured to work with it
-* the web UI does not show AD accounts at all. 
+* only some services were configured to work with it,
+* the web UI did not show AD accounts at all. 
+* the implementation and the configuration was very complex: 4K lines of code and 3 user databases to keep aligned
 
-The underlying architecture suffers of years of adjustments and there are 3 user databases to keep aligned. The old implementation and the configuration was very complex, at least 4K lines of code.
+## Big mail server enhancements
 
-## Big mailserver enhancements
 Mail server received a lot of love from our developers:
 
 * all users automatically have a valid mail address: username@domain (of course, you can disable it)
@@ -41,18 +46,17 @@ Mail server received a lot of love from our developers:
 * mail quota and mail queue status have been moved under the Status menu section
 
 ## Under the Hood
-We have focused on one main aspect: **replace the current user management layer with SSSD**.
 
-What does it mean? It means that we are trying to **create a flexible system which can support authentication and authorization on both OpenLDAP and AD** (as Samba 4 or even a real Windows machine).
+We focused on one main aspect: **replace the current user management layer with [SSSD](https://fedorahosted.org/sssd/)**.
 
 As you can imagine, this is a huge change at many levels, from e-smith layer to web interface.
 
-## Supported and unsupported modules
+Much work have been done and many modules must be adapted to the new core.
 
-Much work have been done under the hood and many modules must be adapted to the new core.
 This release brings a limited number of supported modules, we will work hardly in the next days to add all missing ones.
 
-### Supported modules:
+### Supported modules
+
 * IPS (Snort)
 * Backup
 * DNS and DHCP
@@ -64,7 +68,7 @@ This release brings a limited number of supported modules, we will work hardly i
 * Bandwidth monitor (ntopng)
 * HTTPD
 * OpenVPN
-Collectd with CGP
+* Collectd with CGP
 * MariaDB (MySQL)
 * PostgreSQL
 * SNMP
@@ -77,7 +81,7 @@ Following modules have been moved inside the NethForge:
 * SOGo
 * WebVirtMgr (KVM)
 
-### Temporary unsupported modules:
+### Temporary unsupported modules
 
 * Shared folder, including Samba and HTTP shares (a full refactor is needed)
 * Web proxy and web content filter
@@ -86,12 +90,10 @@ Following modules have been moved inside the NethForge:
 * Pop3 proxy
 * Adagios and OCS inventory
 
-### Deprecated modules:
+### Deprecated modules
 
 * Web fax client (Faxweb2)
 * Collectd web, replaced by CGP
-
-
 
 ## Download and Test
 
