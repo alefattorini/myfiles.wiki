@@ -16,6 +16,7 @@ Account management module is included in the ISO, so after the installation the 
 * connecting a remote Active Directory Domain Controller (Samba or Windows).
 
 By installing additional modules from the Software Center, it is possible to run one of the following identity backends:
+
 * OpenLDAP,
 * Samba Active Directory.
 
