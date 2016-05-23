@@ -66,7 +66,7 @@ Much work has been done and many modules must be adapted to the new core.
 
 This release brings a limited number of supported modules, we will work hard in the next days to add all missing ones.
 
-### NethForge is enabled by default
+### NethForge is now enabled by default
 NethForge is the place where you can find extra modules built by the community.
 The release RPM is now inside the default distribution, so it's enabled by default and a new "NethForge" category will be available inside the Software Center.
 
