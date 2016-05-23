@@ -19,6 +19,8 @@ By installing additional modules from the Software Center, it is possible to run
 * OpenLDAP,
 * Samba Active Directory.
 
+![](http://community.nethserver.org/uploads/db8506/original/2X/6/602f2d38c12edc374b59d25a8961316181249ef2.png)
+
 ## Samba 4 technology
 
 NethServer is now able to act as Samba Active Directory Controller.  Samba Domain Controllers are compatible with the Microsoft Active Directory implementation, that means
@@ -30,7 +32,7 @@ NethServer is now able to act as Samba Active Directory Controller.  Samba Domai
 
 ## Differences from NethServer 6
 
-On NethServer 6, we joined an Active Directory domain in Samba ADS mode, Therefore some limitations came up:
+n NethServer 6, we joined an Active Directory domain in Samba ADS mode, Therefore some limitations came up:
 
 * only some services were configured to work with it,
 * the web UI did not show AD accounts at all,
@@ -40,9 +42,9 @@ The old Windows NT domain controller role, known as Primary Domain Controller (P
 
 The workstation (WS) role supports only guest access to file shares.
 
-Upgrade of NethServer 6 is not implemented in Alpha 3.  It is planned for the future releases.  Both PDC and WS roles should be migrated to Active Directory, to keep the same user authenticated access on file shares.
+**Upgrade of NethServer 6 is not implemented in Alpha 3.**  It is planned for the future releases.  Both PDC and WS roles should be migrated to Active Directory, to keep the same user authenticated access on file shares.
 
-## Big mail server enhancements
+### Big mail server enhancements
 
 Mail server received a lot of love from our developers:
 
@@ -51,7 +53,7 @@ Mail server received a lot of love from our developers:
 * you can now create shared mailboxes and associate them to a custom mail alias
 * mail quota and mail queue status have been moved under the Status menu section
 
-## Under the Hood
+### Under the Hood
 
 We focused on one main aspect: **replace the current user management layer with [SSSD](https://fedorahosted.org/sssd/)**.
 
@@ -108,7 +110,7 @@ You can install it on a virtual machine or on a bare-metal server using a DVD or
 
 Please, note that upgrade from Alpha 2 is NOT supported.
 
-If you find a bug, please report it – every bug you uncover is a chance to improve the experience for thousands of NethServer users worldwide.
+If you find a bug, please report it – every bug you uncover is a chance to improve the experience for thousands of NethServer users worldwide, also our amazing beta testers team will be called upon to give its support on that! 
 
 Together, **we can make NethServer rock-solid**. We have a culture of coordinating new features and pushing fixes upstream as much as possible, and your feedback will help improve not only NethServer but Linux and free software as a whole.
 
@@ -117,4 +119,3 @@ Ready to check it out? Then head to the docs and download:
 * Administrator manual: http://docs.nethserver.org/en/v7a/
 * Developer manual: http://docs.nethserver.org/projects/nethserver-devel/en/v7a/
 * ISO:
-
