@@ -19,7 +19,8 @@ By installing additional modules from the Software Center, it is possible to run
 * OpenLDAP,
 * Samba Active Directory.
 
-![](http://community.nethserver.org/uploads/db8506/original/2X/6/602f2d38c12edc374b59d25a8961316181249ef2.png)
+
+![](http://community.nethserver.org/uploads/db8506/original/2X/3/3cda3b308bf016721a4f4830df4739699e84ef70.png)
 
 ## Samba 4 technology
 
@@ -30,9 +31,11 @@ NethServer is now able to act as Samba Active Directory Controller.  Samba Domai
 * Group policies can be deployed through native MS-Windows tools
 * Windows workstations can seamlessly join the AD Domain, no more registry tweaks are needed.
 
+![](http://community.nethserver.org/uploads/db8506/original/2X/6/602f2d38c12edc374b59d25a8961316181249ef2.png)
+
 ## Differences from NethServer 6
 
-n NethServer 6, we joined an Active Directory domain in Samba ADS mode, Therefore some limitations came up:
+n NethServer 6, we joined an Active Directory domain in Samba ADS mode, therefore some limitations came up:
 
 * only some services were configured to work with it,
 * the web UI did not show AD accounts at all,
@@ -59,9 +62,16 @@ We focused on one main aspect: **replace the current user management layer with 
 
 As you can imagine, this is a huge change at many levels, from e-smith layer to web interface.
 
-Much work have been done and many modules must be adapted to the new core.
+Much work has been done and many modules must be adapted to the new core.
 
-This release brings a limited number of supported modules, we will work hardly in the next days to add all missing ones.
+This release brings a limited number of supported modules, we will work hard in the next days to add all missing ones.
+
+### NethForge is enabled by default
+NethForge is the place where you can find extra modules built by the community.
+The release RPM is now inside the default distribution, so it's enabled by default and a new "NethForge" category will be available inside the Software Center.
+
+![](http://community.nethserver.org/uploads/db8506/original/2X/b/b1a1f4703d33da7f055be504cefccefa9b74fdd4.png)
+
 
 ### Supported modules
 
@@ -93,7 +103,7 @@ Following modules have been moved inside the NethForge:
 
 * Shared folder, including Samba and HTTP shares (a full refactor is needed)
 * Web proxy and web content filter
-* VPN IPSec (tunnels alreay work)
+* VPN IPSec (tunnels already work)
 * Owncloud (need testing with AD and OpenLDAP)
 * Pop3 proxy
 * Adagios and OCS inventory
@@ -105,17 +115,18 @@ Following modules have been moved inside the NethForge:
 
 ## Download and Test
 
-We need your help to **make NethServer 7 the best release yet**, so please take some time to download and try out the Alpha and make sure the things that are important to you are working.
+We need your help to **make NethServer 7 the best release yet**, so please take some time to [download and try out the Alpha](https://sourceforge.net/projects/nethserver/files/nethserver-7.2.1511-alpha3-x86_64.iso/download)  and make sure the things that are important to you are working.
+
 You can install it on a virtual machine or on a bare-metal server using a DVD or USB stick.
 
 Please, note that upgrade from Alpha 2 is NOT supported.
 
-If you find a bug, please report it – every bug you uncover is a chance to improve the experience for thousands of NethServer users worldwide, also our amazing beta testers team will be called upon to give its support on that! 
+If you find a bug, [please report it replying to this topic](http://community.nethserver.org/t/try-nethserver-7-alpha-3-out/3405) – every bug you uncover is a chance to improve the experience for thousands of NethServer users worldwide, also our amazing beta testers team will be called upon to give its support on that! 
 
 Together, **we can make NethServer rock-solid**. We have a culture of coordinating new features and pushing fixes upstream as much as possible, and your feedback will help improve not only NethServer but Linux and free software as a whole.
 
 Ready to check it out? Then head to the docs and download:
-
+* Technical Release Notes: http://docs.nethserver.org/en/v7a/release_notes.html
 * Administrator manual: http://docs.nethserver.org/en/v7a/
 * Developer manual: http://docs.nethserver.org/projects/nethserver-devel/en/v7a/
-* ISO:
+* ISO: https://sourceforge.net/projects/nethserver/files/nethserver-7.2.1511-alpha3-x86_64.iso/download
