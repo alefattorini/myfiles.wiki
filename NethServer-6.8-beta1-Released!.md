@@ -4,8 +4,6 @@ NethServe Beta 1 is here, on schedule for our planned June final release.
 
 The Beta release contains **all the exciting features of NethServer 6.8 in a form that anyone can help test**. This testing, guided by the NethServer team, helps us target and identify bugs.
 
-Please take some time to [download and try out the Beta][1] and make sure the things that are important to you are working. [If you find a bug, please report it][2]. This is a great opportunity for non-programmers to contribute back to NethServer.
-
 ## NethServer Rolling Releases and CentOS
 
 A NethServer system is constituted by RPMs that come mainly from CentOS mirrors and NethServer mirrors. CentOS releases errata and bugfixes recompiling RHEL packages, as reported by the centos-announce mailing list and NethServer does the same, announcing new releases of its specific RPMs [on our community](http://community.nethserver.org).
@@ -47,7 +45,10 @@ When CentOS produces a new minor version like 6.8 they publish a new "minimal" I
 *   Samba shares can now be browseable or hidden 
 *   Various bug fixes on firewall rules and objects, backup web interface, trusted networks, coova chilli, dashboard and bond configuration
 
-## Manual upgrade from 6.7
+## Download or upgrade  
+Please take some time to [download and try out the Beta][1] and make sure the things that are important to you are working. [If you find a bug, please report it][2]. This is a great opportunity for non-programmers to contribute back to NethServer.
+
+### Manual upgrade from 6.7
 The system can be upgraded from the command line.
 
 Make sure the system is fully updated:
