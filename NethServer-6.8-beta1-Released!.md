@@ -48,6 +48,14 @@ When CentOS produces a new minor version like 6.8 they publish a new "minimal" I
 ## Download or upgrade  
 Please take some time to [download and try out the Beta][1] and make sure the things that are important to you are working. [If you find a bug, please report it][2]. This is a great opportunity for non-programmers to contribute back to NethServer.
 
+<div style="text-align:center">
+  <a href="https://sourceforge.net/projects/nethserver/files/nethserver-6.8-beta1-x86_64.iso/download/download"><img align="center" style="float: center;" alt="" src="http://www.nethserver.org/wp-content/uploads/2016/02/download.png" width="63px;" height="63px;" /></a>
+</div>
+
+<div style="text-align:center">
+  <i>NethServer 6.8 Beta 1</i>
+</div>
+
 ### Manual upgrade from 6.7
 The system can be upgraded from the command line.
 
@@ -62,13 +70,7 @@ Clean up yum cache and run update again:
 `yum clean all && yum update`
 Finally, reboot the system (optional).
 
-<div style="text-align:center">
-  <a href="https://sourceforge.net/projects/nethserver/files/nethserver-6.8-beta1-x86_64.iso/download/download"><img align="center" style="float: center;" alt="" src="http://www.nethserver.org/wp-content/uploads/2016/02/download.png" width="63px;" height="63px;" /></a>
-</div>
 
-<div style="text-align:center">
-  <i>NethServer 6.8 Beta 1</i>
-</div>
 
  [1]: https://sourceforge.net/projects/nethserver/files/nethserver-6.8-beta1-x86_64.iso
  [2]: http://community.nethserver.org/t/centos-6-8-is-out-updates-are-available/3449
