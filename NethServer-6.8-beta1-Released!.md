@@ -29,7 +29,7 @@ When CentOS produces a new minor version like 6.8 they publish a new "minimal" I
 *   Added a remote field in OpenVPN interface to cover some scenarios where the OpenVPN client can't find the server by searching for its host name 
 *   New release of WebTop with support for Active Directory, data import from SOGo, and many other updates
 *   Upgrading to Owncloud 7.0.13
-*   Updated language pack and new Portoguese Brazilian language
+*   Updated language pack and Portoguese Brazilian is added
 *   Multiple fixes for: PPPoE, sNAT, IP/MAC binding, squid, RoundCube, DHCP, pulledpork, adagios, vsftpd, pop3 scan, group email addresses creation.
 *   Improve fax report quality
 *   Web antivirus whitelist
