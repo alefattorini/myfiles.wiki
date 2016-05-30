@@ -8,7 +8,7 @@ Please take some time to [download and try out the Beta][1] and make sure the th
 
 ## NethServer Rolling Releases and CentOS
 
-A NethServer system is constituted by RPMs that come mainly from CentOS mirrors and NethServer mirrors. CentOS releases errata and bugfixes recompiling RHEL packages, as reported by the centos-announce mailing list and NethServer does the same, announcing new releases of its specific RPMs.
+A NethServer system is constituted by RPMs that come mainly from CentOS mirrors and NethServer mirrors. CentOS releases errata and bugfixes recompiling RHEL packages, as reported by the centos-announce mailing list and NethServer does the same, announcing new releases of its specific RPMs [on our community](http://community.nethserver.org).
 
 When CentOS produces a new minor version like 6.8 they publish a new "minimal" ISO image, therefore the NethServer developers add a small RPM set on that image together with a kickstart file. The resulting image is the NethServer ISO, with installer, server-manager and other stuff.
 
