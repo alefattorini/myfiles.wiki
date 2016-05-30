@@ -60,14 +60,14 @@ Please take some time to [download and try out the Beta][1] and make sure the th
 The system can be upgraded from the command line.
 
 Make sure the system is fully updated:
-
 `yum update`
+
 Upgrade the nethserver-release package:
-
 `yum localinstall http://mirror.nethserver.org/nethserver/nethserver-release-6.rpm`
-Clean up yum cache and run update again:
 
+Clean up yum cache and run update again:
 `yum clean all && yum update`
+
 Finally, reboot the system (optional).
 
 
