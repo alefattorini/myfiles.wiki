@@ -47,6 +47,20 @@ When CentOS produces a new minor version like 6.8 they publish a new "minimal" I
 *   Samba shares can now be browseable or hidden 
 *   Various bug fixes on firewall rules and objects, backup web interface, trusted networks, coova chilli, dashboard and bond configuration
 
+## Manual upgrade from 6.7
+The system can be upgraded from the command line.
+
+Make sure the system is fully updated:
+
+`yum update`
+Upgrade the nethserver-release package:
+
+`yum localinstall http://mirror.nethserver.org/nethserver/nethserver-release-6.rpm`
+Clean up yum cache and run update again:
+
+`yum clean all && yum update`
+Finally, reboot the system (optional).
+
 <div style="text-align:center">
   <a href="https://sourceforge.net/projects/nethserver/files/nethserver-6.8-beta1-x86_64.iso/download/download"><img align="center" style="float: center;" alt="" src="http://www.nethserver.org/wp-content/uploads/2016/02/download.png" width="63px;" height="63px;" /></a>
 </div>
