@@ -20,7 +20,7 @@ When CentOS produces a new minor version like 6.8 they publish a new "minimal" I
 *   Use DNSBL to fight spam
 *   IPsec site-to-site support
 *   Support for CIDR and IP ranges as source and destination for proxy bypass
-*   Bonding mode: you can now create a bond with specific mode (active-backup, balance round robin, etc) from the Network page
+*   Bonding mode: it's now possible to specify the bond mode (active-backup, balance round robin, etc) from the Network page
 *   NethForge is now install and enabled by default like in 7
 *   YUM clean button
 *   Ntopng memory usage optimized
