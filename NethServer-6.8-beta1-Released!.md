@@ -11,7 +11,7 @@ A NethServer system is constituted by RPMs that come mainly from CentOS mirrors 
 When CentOS produces a new minor version like 6.8 they publish a new "minimal" ISO image, therefore the NethServer developers do the same adding a small RPM set on that image together with a kickstart file. **The resulting image is the NethServer ISO**, with installer, server-manager and other stuff.
 
 ## NethServer 6.8 beta1 changes from 6.7
-
+### Highlights
 *   Upstream [updates from CentOS 6.8][3]
 *   Firewall: web interface for policy routing
 *   Simplified Multi WAN configuration
@@ -21,29 +21,42 @@ When CentOS produces a new minor version like 6.8 they publish a new "minimal" I
 *   Bonding mode: it's now possible to specify the bond mode (active-backup, balance round robin, etc) from the Network page
 *   NethForge is now install and enabled by default like in 7
 *   YUM clean button
+
+### Firewall and Ntopng
 *   Ntopng memory usage optimized
-*   Support for multiple interfaces on ntopng
+*   Support for multiple interfaces on Ntopng
 *   Hairpin NAT from blue and orange
-*   Added a remote field in OpenVPN interface to cover some scenarios where the OpenVPN client can't find the server by searching for its host name 
-*   New release of WebTop with support for Active Directory, data import from SOGo, and many other updates
-*   Upgrading to Owncloud 7.0.13
-*   Updated language pack and Portoguese Brazilian is added
-*   Multiple fixes for: PPPoE, sNAT, IP/MAC binding, squid, RoundCube, DHCP, pulledpork, adagios, vsftpd, pop3 scan, group email addresses creation.
-*   Improve fax report quality
+
+
+### Proxy and Content Filter
 *   Web antivirus whitelist
 *   AD groups for squidguard profiles
-*   IPsec tunnels with PPPoE
 *   Add CIDR subnets and ip ranges as hosts without proxy in Proxy
 *   New WPAD implementation which includes also proxy bypass
-*   Mail to fax
-*   Many bug fixes and small enhancements
-*   Enhancements to email archive filter
+
+### VPN
+*   IPsec tunnels with PPPoE
 *   L2TP now correctly works with multi WAN
 *   IPSec tunnels automatically enable firewall-to-firewall traffic
 *   New "Public IP" field for OpenVPN to ease client configuration
+*   Added a remote field in OpenVPN interface to cover some scenarios where the OpenVPN client can't find the server by searching for its host name 
+
+## Fax Server
+*   Mail to fax
+*   Improve fax report quality
+
+## Shared Folders and PDC
 *   Samba now supports roaming profiles fir Windows 8,8,1 and 10 
 *   Samba shares can now be browseable or hidden 
+
+### Various upgrades
+*   New release of WebTop with support for Active Directory, data import from SOGo, and many other updates
+*   Upgrading to Owncloud 7.0.13
+*   Updated language pack and Portoguese Brazilian is added
+
+## Others
 *   Various bug fixes on firewall rules and objects, backup web interface, trusted networks, coova chilli, dashboard and bond configuration
+*   Multiple enhancments for: PPPoE, sNAT, IP/MAC binding, squid, RoundCube, DHCP, pulledpork, adagios, vsftpd, pop3 scan, group email addresses creation.
 
 ## Download or upgrade  
 Please take some time to [download and try out the Beta][1] and make sure the things that are important to you are working. [If you find a bug, please report it][2]. This is a great opportunity for non-programmers to contribute back to NethServer.
